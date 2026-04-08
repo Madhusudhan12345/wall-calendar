@@ -9,20 +9,12 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "^16.2.2",
-<<<<<<< HEAD
+    "next": "14.2.0",
     "react": "18.3.0",
     "react-dom": "18.3.0"
   },
   "devDependencies": {
     "eslint": "8.57.0",
-=======
-    "react": "^18.3.0",
-    "react-dom": "^18.3.0"
-  },
-  "devDependencies": {
-    "eslint": "^8.57.0",
->>>>>>> fb93f0cf3c876a2a78a054969e9d827e39b33a3c
-    "eslint-config-next": "^16.2.2"
+    "eslint-config-next": "14.2.0"
   }
 }
